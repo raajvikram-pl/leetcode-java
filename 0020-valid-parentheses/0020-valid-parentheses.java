@@ -1,4 +1,5 @@
-
+// Pattern: Stack (Matching Brackets)
+// Time: O(N) | Space: O(N)
 import java.util.Stack;
 
 class Solution {
