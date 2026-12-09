@@ -8,6 +8,7 @@ Daily LeetCode DSA solutions in Java
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/raajvikram-pl/leetcode-java/tree/main/0020-valid-parentheses/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/raajvikram-pl/leetcode-java/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -21,6 +22,7 @@ Daily LeetCode DSA solutions in Java
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/raajvikram-pl/leetcode-java/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/raajvikram-pl/leetcode-java/tree/main/2256-minimum-average-difference/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -53,4 +55,12 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2256-minimum-average-difference](https://github.com/raajvikram-pl/leetcode-java/tree/main/2256-minimum-average-difference/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2301-match-substring-after-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/2301-match-substring-after-replacement/) | Hard |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2301-match-substring-after-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/2301-match-substring-after-replacement/) | Hard |
 <!---LeetCode Topics End-->
