@@ -9,6 +9,7 @@ Daily LeetCode DSA solutions in Java
 | [0020-valid-parentheses](https://github.com/raajvikram-pl/leetcode-java/tree/main/0020-valid-parentheses/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/raajvikram-pl/leetcode-java/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [3983-subsequence-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -69,4 +70,8 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/raajvikram-pl/leetcode-java/tree/main/2295-replace-elements-in-an-array/) | Medium |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 <!---LeetCode Topics End-->
