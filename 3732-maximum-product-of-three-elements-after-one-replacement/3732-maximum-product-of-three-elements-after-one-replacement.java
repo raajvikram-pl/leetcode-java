@@ -1,4 +1,4 @@
-// Approach: Track the two largest absolute values and multiply them by 100000, choosing the replacement sign for a positive product.
+// Approach: Find the two largest absolute values and multiply them by 100000 using the optimal replacement sign.
 // Time Complexity: O(n), Space Complexity: O(1).
 
 class Solution {
