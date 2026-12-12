@@ -25,6 +25,7 @@ Daily LeetCode DSA solutions in Java
 | [2256-minimum-average-difference](https://github.com/raajvikram-pl/leetcode-java/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/raajvikram-pl/leetcode-java/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -53,6 +54,7 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/raajvikram-pl/leetcode-java/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -74,4 +76,12 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3983-subsequence-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3983-subsequence-after-one-replacement/) | Medium |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 <!---LeetCode Topics End-->
