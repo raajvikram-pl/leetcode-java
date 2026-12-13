@@ -7,6 +7,7 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/raajvikram-pl/leetcode-java/tree/main/0020-valid-parentheses/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/raajvikram-pl/leetcode-java/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/raajvikram-pl/leetcode-java/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3983-subsequence-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3983-subsequence-after-one-replacement/) | Medium |
