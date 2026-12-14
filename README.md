@@ -22,6 +22,7 @@ Daily LeetCode DSA solutions in Java
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/raajvikram-pl/leetcode-java/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/raajvikram-pl/leetcode-java/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/raajvikram-pl/leetcode-java/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/raajvikram-pl/leetcode-java/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -51,6 +52,7 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/raajvikram-pl/leetcode-java/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/raajvikram-pl/leetcode-java/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -85,4 +87,8 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/raajvikram-pl/leetcode-java/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 <!---LeetCode Topics End-->
