@@ -6,6 +6,7 @@ Daily LeetCode DSA solutions in Java
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/raajvikram-pl/leetcode-java/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0020-valid-parentheses](https://github.com/raajvikram-pl/leetcode-java/tree/main/0020-valid-parentheses/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/raajvikram-pl/leetcode-java/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/raajvikram-pl/leetcode-java/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
@@ -70,6 +71,7 @@ Daily LeetCode DSA solutions in Java
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/raajvikram-pl/leetcode-java/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/raajvikram-pl/leetcode-java/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## String Matching
@@ -114,4 +116,8 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/raajvikram-pl/leetcode-java/tree/main/0002-add-two-numbers/) | Medium |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/raajvikram-pl/leetcode-java/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 <!---LeetCode Topics End-->
