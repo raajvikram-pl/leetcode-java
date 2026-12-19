@@ -101,6 +101,7 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/raajvikram-pl/leetcode-java/tree/main/0002-add-two-numbers/) | Medium |
+| [0007-reverse-integer](https://github.com/raajvikram-pl/leetcode-java/tree/main/0007-reverse-integer/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
