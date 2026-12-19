@@ -29,6 +29,7 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/raajvikram-pl/leetcode-java/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0011-container-with-most-water](https://github.com/raajvikram-pl/leetcode-java/tree/main/0011-container-with-most-water/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/raajvikram-pl/leetcode-java/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/raajvikram-pl/leetcode-java/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/raajvikram-pl/leetcode-java/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -73,6 +74,7 @@ Daily LeetCode DSA solutions in Java
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/raajvikram-pl/leetcode-java/tree/main/0011-container-with-most-water/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/raajvikram-pl/leetcode-java/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Prefix Sum
@@ -98,6 +100,7 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/raajvikram-pl/leetcode-java/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0011-container-with-most-water](https://github.com/raajvikram-pl/leetcode-java/tree/main/0011-container-with-most-water/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/raajvikram-pl/leetcode-java/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Math
