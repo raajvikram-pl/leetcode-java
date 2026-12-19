@@ -9,6 +9,7 @@ Daily LeetCode DSA solutions in Java
 | [0003-longest-substring-without-repeating-characters](https://github.com/raajvikram-pl/leetcode-java/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0005-longest-palindromic-substring](https://github.com/raajvikram-pl/leetcode-java/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0006-zigzag-conversion](https://github.com/raajvikram-pl/leetcode-java/tree/main/0006-zigzag-conversion/) | Medium |
+| [0008-string-to-integer-atoi](https://github.com/raajvikram-pl/leetcode-java/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0020-valid-parentheses](https://github.com/raajvikram-pl/leetcode-java/tree/main/0020-valid-parentheses/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/raajvikram-pl/leetcode-java/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/raajvikram-pl/leetcode-java/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
