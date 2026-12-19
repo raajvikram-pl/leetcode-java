@@ -11,6 +11,7 @@ Daily LeetCode DSA solutions in Java
 | [0006-zigzag-conversion](https://github.com/raajvikram-pl/leetcode-java/tree/main/0006-zigzag-conversion/) | Medium |
 | [0020-valid-parentheses](https://github.com/raajvikram-pl/leetcode-java/tree/main/0020-valid-parentheses/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/raajvikram-pl/leetcode-java/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/raajvikram-pl/leetcode-java/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/raajvikram-pl/leetcode-java/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3983-subsequence-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3983-subsequence-after-one-replacement/) | Medium |
@@ -26,6 +27,7 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/raajvikram-pl/leetcode-java/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/raajvikram-pl/leetcode-java/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/raajvikram-pl/leetcode-java/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/raajvikram-pl/leetcode-java/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/raajvikram-pl/leetcode-java/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -93,6 +95,7 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/raajvikram-pl/leetcode-java/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/raajvikram-pl/leetcode-java/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Math
 | Problem Name | Difficulty |
