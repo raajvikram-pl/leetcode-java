@@ -34,6 +34,7 @@ Daily LeetCode DSA solutions in Java
 | [0004-median-of-two-sorted-arrays](https://github.com/raajvikram-pl/leetcode-java/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0011-container-with-most-water](https://github.com/raajvikram-pl/leetcode-java/tree/main/0011-container-with-most-water/) | Medium |
 | [0014-longest-common-prefix](https://github.com/raajvikram-pl/leetcode-java/tree/main/0014-longest-common-prefix/) | Easy |
+| [0015-3sum](https://github.com/raajvikram-pl/leetcode-java/tree/main/0015-3sum/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/raajvikram-pl/leetcode-java/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/raajvikram-pl/leetcode-java/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/raajvikram-pl/leetcode-java/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -107,6 +108,7 @@ Daily LeetCode DSA solutions in Java
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/raajvikram-pl/leetcode-java/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0011-container-with-most-water](https://github.com/raajvikram-pl/leetcode-java/tree/main/0011-container-with-most-water/) | Medium |
+| [0015-3sum](https://github.com/raajvikram-pl/leetcode-java/tree/main/0015-3sum/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/raajvikram-pl/leetcode-java/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Math
@@ -119,6 +121,7 @@ Daily LeetCode DSA solutions in Java
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/raajvikram-pl/leetcode-java/tree/main/0015-3sum/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
