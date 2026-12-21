@@ -14,6 +14,7 @@ Daily LeetCode DSA solutions in Java
 | [0012-integer-to-roman](https://github.com/raajvikram-pl/leetcode-java/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/raajvikram-pl/leetcode-java/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/raajvikram-pl/leetcode-java/tree/main/0014-longest-common-prefix/) | Easy |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/raajvikram-pl/leetcode-java/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0020-valid-parentheses](https://github.com/raajvikram-pl/leetcode-java/tree/main/0020-valid-parentheses/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/raajvikram-pl/leetcode-java/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/raajvikram-pl/leetcode-java/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -98,6 +99,7 @@ Daily LeetCode DSA solutions in Java
 | [0003-longest-substring-without-repeating-characters](https://github.com/raajvikram-pl/leetcode-java/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0012-integer-to-roman](https://github.com/raajvikram-pl/leetcode-java/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/raajvikram-pl/leetcode-java/tree/main/0013-roman-to-integer/) | Easy |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/raajvikram-pl/leetcode-java/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/raajvikram-pl/leetcode-java/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## String Matching
@@ -181,4 +183,8 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/raajvikram-pl/leetcode-java/tree/main/0014-longest-common-prefix/) | Easy |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/raajvikram-pl/leetcode-java/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 <!---LeetCode Topics End-->
