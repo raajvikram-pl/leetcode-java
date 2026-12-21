@@ -1,50 +1,30 @@
-
-// 22. Generate Parentheses
-// Approach: Backtracking + Pruning
-// Time Complexity: O(Cn * n), where Cn is the nth Catalan number
-// Space Complexity: O(n) auxiliary space, excluding output
-
-import java.util.*;
+// #intuition: Build strings by adding '(' or ')' only when the parentheses remain valid (never more ')' than '(').
+// #approach: Backtracking with char[] buffer; add '(' if open < n, add ')' if close < open, record when length hits 2*n.
+// #complexity: Time: O(4^n / sqrt(n)) | Space: O(n) auxiliary
+import java.util.ArrayList;
+import java.util.List;
 
 class Solution {
-
     public List<String> generateParenthesis(int n) {
-
         List<String> result = new ArrayList<>();
-
-        backtrack(result, new StringBuilder(), 0, 0, n);
-
+        backtrack(new char[n * 2], 0, 0, 0, n, result);
         return result;
     }
 
-    private void backtrack(List<String> result,
-                           StringBuilder current,
-                           int open, int close, int n) {
-
-        // A complete valid combination is formed
-        if (current.length() == 2 * n) {
-            result.add(current.toString());
+    private void backtrack(char[] current, int pos, int open, int close, int n, List<String> result) {
+        if (pos == current.length) {
+            result.add(new String(current));
             return;
         }
 
-        // Add opening parenthesis
         if (open < n) {
-
-            current.append('(');
-
-            backtrack(result, current, open + 1, close, n);
-
-            current.deleteCharAt(current.length() - 1);
+            current[pos] = '(';
+            backtrack(current, pos + 1, open + 1, close, n, result);
         }
 
-        // Add closing parenthesis
         if (close < open) {
-
-            current.append(')');
-
-            backtrack(result, current, open, close + 1, n);
-
-            current.deleteCharAt(current.length() - 1);
+            current[pos] = ')';
+            backtrack(current, pos + 1, open, close + 1, n, result);
         }
     }
 }
