@@ -157,11 +157,13 @@ Daily LeetCode DSA solutions in Java
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/raajvikram-pl/leetcode-java/tree/main/0002-add-two-numbers/) | Medium |
 | [0023-merge-k-sorted-lists](https://github.com/raajvikram-pl/leetcode-java/tree/main/0023-merge-k-sorted-lists/) | Hard |
+| [0024-swap-nodes-in-pairs](https://github.com/raajvikram-pl/leetcode-java/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/raajvikram-pl/leetcode-java/tree/main/0002-add-two-numbers/) | Medium |
 | [0010-regular-expression-matching](https://github.com/raajvikram-pl/leetcode-java/tree/main/0010-regular-expression-matching/) | Hard |
+| [0024-swap-nodes-in-pairs](https://github.com/raajvikram-pl/leetcode-java/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
