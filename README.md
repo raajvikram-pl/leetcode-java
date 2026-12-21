@@ -16,6 +16,7 @@ Daily LeetCode DSA solutions in Java
 | [0014-longest-common-prefix](https://github.com/raajvikram-pl/leetcode-java/tree/main/0014-longest-common-prefix/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/raajvikram-pl/leetcode-java/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0020-valid-parentheses](https://github.com/raajvikram-pl/leetcode-java/tree/main/0020-valid-parentheses/) | Easy |
+| [0022-generate-parentheses](https://github.com/raajvikram-pl/leetcode-java/tree/main/0022-generate-parentheses/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/raajvikram-pl/leetcode-java/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/raajvikram-pl/leetcode-java/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/raajvikram-pl/leetcode-java/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
@@ -31,6 +32,7 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/raajvikram-pl/leetcode-java/tree/main/0020-valid-parentheses/) | Easy |
+| [0022-generate-parentheses](https://github.com/raajvikram-pl/leetcode-java/tree/main/0022-generate-parentheses/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -78,6 +80,7 @@ Daily LeetCode DSA solutions in Java
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/raajvikram-pl/leetcode-java/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0010-regular-expression-matching](https://github.com/raajvikram-pl/leetcode-java/tree/main/0010-regular-expression-matching/) | Hard |
+| [0022-generate-parentheses](https://github.com/raajvikram-pl/leetcode-java/tree/main/0022-generate-parentheses/) | Medium |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/raajvikram-pl/leetcode-java/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/raajvikram-pl/leetcode-java/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/raajvikram-pl/leetcode-java/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -190,4 +193,5 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/raajvikram-pl/leetcode-java/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0022-generate-parentheses](https://github.com/raajvikram-pl/leetcode-java/tree/main/0022-generate-parentheses/) | Medium |
 <!---LeetCode Topics End-->
