@@ -131,6 +131,7 @@ Daily LeetCode DSA solutions in Java
 | [0007-reverse-integer](https://github.com/raajvikram-pl/leetcode-java/tree/main/0007-reverse-integer/) | Medium |
 | [0012-integer-to-roman](https://github.com/raajvikram-pl/leetcode-java/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/raajvikram-pl/leetcode-java/tree/main/0013-roman-to-integer/) | Easy |
+| [1201-ugly-number-iii](https://github.com/raajvikram-pl/leetcode-java/tree/main/1201-ugly-number-iii/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -174,6 +175,7 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/raajvikram-pl/leetcode-java/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [1201-ugly-number-iii](https://github.com/raajvikram-pl/leetcode-java/tree/main/1201-ugly-number-iii/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -212,4 +214,28 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/raajvikram-pl/leetcode-java/tree/main/0023-merge-k-sorted-lists/) | Hard |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/raajvikram-pl/leetcode-java/tree/main/1201-ugly-number-iii/) | Medium |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/raajvikram-pl/leetcode-java/tree/main/1201-ugly-number-iii/) | Medium |
+## Least Common Multiple
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/raajvikram-pl/leetcode-java/tree/main/1201-ugly-number-iii/) | Medium |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/raajvikram-pl/leetcode-java/tree/main/1201-ugly-number-iii/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/raajvikram-pl/leetcode-java/tree/main/1201-ugly-number-iii/) | Medium |
+## Inclusion-Exclusion Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/raajvikram-pl/leetcode-java/tree/main/1201-ugly-number-iii/) | Medium |
 <!---LeetCode Topics End-->
