@@ -17,6 +17,7 @@ Daily LeetCode DSA solutions in Java
 | [0017-letter-combinations-of-a-phone-number](https://github.com/raajvikram-pl/leetcode-java/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0020-valid-parentheses](https://github.com/raajvikram-pl/leetcode-java/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/raajvikram-pl/leetcode-java/tree/main/0022-generate-parentheses/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/raajvikram-pl/leetcode-java/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/raajvikram-pl/leetcode-java/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/raajvikram-pl/leetcode-java/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/raajvikram-pl/leetcode-java/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
@@ -42,6 +43,7 @@ Daily LeetCode DSA solutions in Java
 | [0015-3sum](https://github.com/raajvikram-pl/leetcode-java/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/raajvikram-pl/leetcode-java/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/raajvikram-pl/leetcode-java/tree/main/0018-4sum/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/raajvikram-pl/leetcode-java/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/raajvikram-pl/leetcode-java/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/raajvikram-pl/leetcode-java/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/raajvikram-pl/leetcode-java/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -57,6 +59,7 @@ Daily LeetCode DSA solutions in Java
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/raajvikram-pl/leetcode-java/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/raajvikram-pl/leetcode-java/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/raajvikram-pl/leetcode-java/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Graph Theory
@@ -104,6 +107,7 @@ Daily LeetCode DSA solutions in Java
 | [0012-integer-to-roman](https://github.com/raajvikram-pl/leetcode-java/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/raajvikram-pl/leetcode-java/tree/main/0013-roman-to-integer/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/raajvikram-pl/leetcode-java/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/raajvikram-pl/leetcode-java/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/raajvikram-pl/leetcode-java/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## String Matching
@@ -139,6 +143,7 @@ Daily LeetCode DSA solutions in Java
 | [0015-3sum](https://github.com/raajvikram-pl/leetcode-java/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/raajvikram-pl/leetcode-java/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/raajvikram-pl/leetcode-java/tree/main/0018-4sum/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/raajvikram-pl/leetcode-java/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
@@ -148,6 +153,7 @@ Daily LeetCode DSA solutions in Java
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/raajvikram-pl/leetcode-java/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/raajvikram-pl/leetcode-java/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -238,4 +244,8 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/raajvikram-pl/leetcode-java/tree/main/1201-ugly-number-iii/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/raajvikram-pl/leetcode-java/tree/main/1202-smallest-string-with-swaps/) | Medium |
 <!---LeetCode Topics End-->
