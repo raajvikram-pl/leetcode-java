@@ -23,6 +23,7 @@ Daily LeetCode DSA solutions in Java
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/raajvikram-pl/leetcode-java/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/raajvikram-pl/leetcode-java/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/raajvikram-pl/leetcode-java/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
@@ -94,6 +95,7 @@ Daily LeetCode DSA solutions in Java
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/raajvikram-pl/leetcode-java/tree/main/0011-container-with-most-water/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/raajvikram-pl/leetcode-java/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/raajvikram-pl/leetcode-java/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -110,6 +112,7 @@ Daily LeetCode DSA solutions in Java
 | [1202-smallest-string-with-swaps](https://github.com/raajvikram-pl/leetcode-java/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/raajvikram-pl/leetcode-java/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/raajvikram-pl/leetcode-java/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -144,6 +147,7 @@ Daily LeetCode DSA solutions in Java
 | [0016-3sum-closest](https://github.com/raajvikram-pl/leetcode-java/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/raajvikram-pl/leetcode-java/tree/main/0018-4sum/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/raajvikram-pl/leetcode-java/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/raajvikram-pl/leetcode-java/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
@@ -248,4 +252,8 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/raajvikram-pl/leetcode-java/tree/main/1202-smallest-string-with-swaps/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/raajvikram-pl/leetcode-java/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 <!---LeetCode Topics End-->
