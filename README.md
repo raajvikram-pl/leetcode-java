@@ -141,6 +141,7 @@ Daily LeetCode DSA solutions in Java
 | [0007-reverse-integer](https://github.com/raajvikram-pl/leetcode-java/tree/main/0007-reverse-integer/) | Medium |
 | [0012-integer-to-roman](https://github.com/raajvikram-pl/leetcode-java/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/raajvikram-pl/leetcode-java/tree/main/0013-roman-to-integer/) | Easy |
+| [0319-bulb-switcher](https://github.com/raajvikram-pl/leetcode-java/tree/main/0319-bulb-switcher/) | Medium |
 | [1201-ugly-number-iii](https://github.com/raajvikram-pl/leetcode-java/tree/main/1201-ugly-number-iii/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Sorting
@@ -259,4 +260,8 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/raajvikram-pl/leetcode-java/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/raajvikram-pl/leetcode-java/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
