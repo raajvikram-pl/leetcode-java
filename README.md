@@ -61,6 +61,7 @@ Daily LeetCode DSA solutions in Java
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/raajvikram-pl/leetcode-java/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/raajvikram-pl/leetcode-java/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/raajvikram-pl/leetcode-java/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/raajvikram-pl/leetcode-java/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -142,6 +143,7 @@ Daily LeetCode DSA solutions in Java
 | [0012-integer-to-roman](https://github.com/raajvikram-pl/leetcode-java/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/raajvikram-pl/leetcode-java/tree/main/0013-roman-to-integer/) | Easy |
 | [0319-bulb-switcher](https://github.com/raajvikram-pl/leetcode-java/tree/main/0319-bulb-switcher/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/raajvikram-pl/leetcode-java/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1201-ugly-number-iii](https://github.com/raajvikram-pl/leetcode-java/tree/main/1201-ugly-number-iii/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/raajvikram-pl/leetcode-java/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Sorting
@@ -161,6 +163,7 @@ Daily LeetCode DSA solutions in Java
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/raajvikram-pl/leetcode-java/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/raajvikram-pl/leetcode-java/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/raajvikram-pl/leetcode-java/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Enumeration
@@ -264,4 +267,8 @@ Daily LeetCode DSA solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/raajvikram-pl/leetcode-java/tree/main/0319-bulb-switcher/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/raajvikram-pl/leetcode-java/tree/main/0672-bulb-switcher-ii/) | Medium |
 <!---LeetCode Topics End-->
